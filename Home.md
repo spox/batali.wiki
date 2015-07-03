@@ -60,7 +60,7 @@ individual nodes. In this case we want to know what cookbooks are
 _allowed_ within a solution, and ensure all those cookbooks are
 available. Batali provides infrastructure level manifests by setting
 the `infrastructure` flag, either as a configuration element or as a
-command line option. See [configuration][5] for more information.
+command line option. See [configuration][2] for more information.
 
 [1]: batali-basics "The basic things to know about Batali"
 [2]: batali-configuration "Batali is configurable"
