@@ -9,5 +9,5 @@ Batali is a cookbook resolver. It's built to be light weight
 but feature rich. Batali helps to manage your cookbooks and
 stay out of your way.
 
-- [Batali basics]()
+- [Batali basics](batali-basics)
 - [Using Batali with ChefDK]()
